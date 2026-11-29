@@ -101,3 +101,6 @@ footer {
 
 /* Utility */
 .muted { color: var(--muted); }
+
+/* CV links */
+.cv a { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 0.15em; }
