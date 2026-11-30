@@ -33,7 +33,7 @@ cv_footer: true
   <li>J. Prieto. <em><a href="https://matematicas.uam.es/~fernando.chamizo/supervision/TFG/past/memoirs/TFG_javier_prieto.pdf">Representations, Lie Groups, and Elementary Particles</a>.</em> Mathematics thesis, Universidad Autónoma de Madrid (2019).</li>
   <li>J. Prieto et al. <em><a href="https://doi.org/10.18429/JACoW-IPAC2018-TUPAF050">Beam Dynamics Simulations of the Effect of Power Converter Ripple on Slow Extraction at the CERN SPS</a>.</em> IPAC 2018, pp. 818–821.</li>
   <li>J. Prieto et al. <em><a href="https://doi.org/10.18429/JACoW-IPAC2018-TUPAF052">Effects of Electrostatic Septum Alignment on Particle Loss During Slow Extraction at CERN SPS</a>.</em> IPAC 2018, pp. 826–829.</li>
-  <li>J. Prieto. <em>Supervised Learning in Recurrent Spiking Neural Networks of LIF Neurons.</em> Unpublished thesis (2017).</li>
+  <li>J. Prieto. <em><a href="https://github.com/javipus/spikingNets/blob/master/thesis.pdf">Supervised Learning in Recurrent Spiking Neural Networks of LIF Neurons</a>.</em> Physics thesis, Universidad Autónoma de Madrid (2017). <a href="https://github.com/javipus/spikingNets">Code</a>.</li>
 </ul>
 
 <h2>Skills</h2>
