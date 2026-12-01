@@ -2,7 +2,6 @@
 layout: page
 title: About
 permalink: /about/
-cv_footer: true
 ---
 
 <div class="cv">
